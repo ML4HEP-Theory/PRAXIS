@@ -472,6 +472,7 @@ hand. The Python error is printed underneath. Correct the file, or delete it.
 ```
 PRAXIS/
 ├── README.md
+├── LICENSE
 ├── smeft_analysis.py                          # entry point: runs the scans, writes summaries and plots
 ├── smeft_test_wcs_auto_wpydict_wmassless.sh   # scan driver: one MadGraph run per operator
 ├── operators.txt                              # the operators that are scanned
