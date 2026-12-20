@@ -1,0 +1,27 @@
+# Runtime dependencies for the SMEFT operator scanning toolkit.
+#
+# MadGraph5_aMC@NLO (MG5) is an external dependency that must be installed
+# separately; see https://launchpad.net/mg5amcnlo.
+# The 'smeft' UFO model must be importable from within your MG5 installation
+# (typically placed in MG5/models/).
+#
+# Install Python dependencies into your working environment with:
+#   pip install -r requirements.txt
+
+# Numerical arrays (smeft_analysis.py, lhe2csv.py)
+numpy>=1.21
+
+# Plotting: checkerboard and pulls figures (smeft_analysis.py).
+# LaTeX is optional.  With 'latex', 'dvipng', the amssymb package and the
+# Times fonts installed, the plot labels are typeset with LaTeX; without
+# them smeft_analysis.py says so and uses matplotlib's built-in text.
+matplotlib>=3.5
+
+# LHE event-file parsing (lhe2csv.py).  Any release from 0.7 on works, 2.x
+# included: lhe2csv.py uses whichever reader interface is installed.
+pylhe>=0.7
+
+# Not imported by PRAXIS itself.  MadGraph needs it and will not start
+# without it, and MadGraph runs under the python3 found on your PATH, so it
+# belongs in the same environment as the packages above.
+six

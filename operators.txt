@@ -1,0 +1,100 @@
+# PRAXIS Wilson-coefficient list — SINGLE SOURCE OF TRUTH.
+#
+# Read at runtime by both smeft_test_wcs_auto_wpydict_wmassless.sh (the MG5
+# scan driver) and smeft_analysis.py (the orchestrator/plotter).  Do not
+# duplicate this list in either of those files.
+#
+# Names are the real parts of the Warsaw-basis dimension-6 operators as
+# parameterised in the SMEFTsim UFO model (see "Installing the smeft model"
+# in README.md for how to verify that your installed model variant uses these
+# names).  MG5 matches parameter names case-insensitively, so these are
+# written lowercase even though SMEFTsim itself uses mixed case (cHbox,
+# ceHRe, ...).
+#
+# Order is preserved as read, one operator per line.  Blank lines and lines
+# beginning with '#' are ignored.  Adding or removing an operator here is
+# picked up by both consumers automatically; run-to-operator association is
+# recorded explicitly in each scan's manifest, so ordering changes cannot
+# silently mislabel results.
+#
+# Reference: Grzadkowski et al., JHEP 10 (2010) 085.
+
+# ── Gauge / Higgs (X^3, H^6, H^4 D^2, X^2 H^2) ───────────────────────────
+cg
+cw
+ch
+chbox
+chdd
+chg
+chw
+chb
+chwb
+
+# ── Yukawa-type (psi^2 H^3), real parts ──────────────────────────────────
+cehre
+cuhre
+cdhre
+
+# ── Dipole (psi^2 X H), real parts ───────────────────────────────────────
+cewre
+cebre
+cugre
+cuwre
+cubre
+cdgre
+cdwre
+cdbre
+
+# ── Higgs-current (psi^2 H^2 D) ──────────────────────────────────────────
+chl1
+chl3
+che
+chq1
+chq3
+chu
+chd
+chudre
+
+# ── Four-fermion: four leptons ───────────────────────────────────────────
+cll
+cll1
+
+# ── Four-fermion: four quarks (same-chirality vector) ────────────────────
+cqq1
+cqq11
+cqq3
+cqq31
+
+# ── Four-fermion: two leptons + two quarks (vector) ──────────────────────
+clq1
+clq3
+
+# ── Four-fermion: remaining same-chirality ───────────────────────────────
+cee
+cuu
+cuu1
+cdd
+cdd1
+ceu
+ced
+cud1
+cud8
+
+# ── Four-fermion: mixed chirality ────────────────────────────────────────
+cle
+clu
+cld
+cqe
+cqu1
+cqu8
+cqd1
+cqd8
+
+# ── Four-fermion: scalar / tensor, real parts ────────────────────────────
+cledqre
+cquqd1re
+cquqd11re
+cquqd8re
+cquqd81re
+clequ1re
+clequ3re
